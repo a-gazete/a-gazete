@@ -2,13 +2,15 @@
 
 # A-Gazete
 
+In order of writing within the sections.
 
+- [Quantum Turmoil](https://a-gazete.github.io/quantum-turmoil/)
 - [Kurt Taktiği](https://a-gazete.github.io/kurt-taktigi/)
 - [Ala:6-8'in Bazı Yorumlanmaları Üzerine Bir Yorum](https://a-gazete.github.io/Ala6-8)
-- [What’s the Worst That Can Happen?](https://a-gazete.github.io/howbd)
-- [Türkler ve Mizah](https://a-gazete.github.io/turkler_mizah/)
 - [Trump Deli Mi?](https://a-gazete.github.io/dl-ovgu/)
+- [What’s the Worst That Can Happen?](https://a-gazete.github.io/howbd)
 - [Wish-Granting Universe](https://a-gazete.github.io/wish-granting-universe/)
+- [Türkler ve Mizah](https://a-gazete.github.io/turkler_mizah/)
   
 ==============================================
   
