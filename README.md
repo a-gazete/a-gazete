@@ -13,8 +13,16 @@ In order of writing within the sections.
 - [Wish-Granting Universe](https://a-gazete.github.io/wish-granting-universe/)
 - [Türkler ve Mizah](https://a-gazete.github.io/turkler_mizah/)
   
-==============================================
-  
+<br>
+
+## Soru/Merak
+
+- [Arapça "Fıtrat" ve Fransızca "Etre"](https://a-gazete.github.io/fitrat-etre/)
+
+<br>
+
+## Dizinler 
+
 * [Cem Karaca'nın Okuduğu Türküler](https://a-gazete.github.io/cem-karaca-turkuler/)
 * [Rüya Yorumları](https://obscure-carnival-jw4vw7776g3qqqp-8080.app.github.dev/ruyalar)  
 /*&nbsp;&nbsp;&nbsp;&nbsp; Bu bağlantı/sistem tıkladığınızda çalışmıyorsa, çalıştırmak için bana haber verin. Codespace-de çalıştırdığım için arada bir "dürtüklemem" gerekiyor.
