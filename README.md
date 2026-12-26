@@ -4,6 +4,7 @@
 
 In order of writing within the sections.
 
+- [Alpöge’s Proof of Reimann Conjecture – The Reactions](https://a-gazete.github.io/alpoge-reimann/)
 - [Quantum Turmoil](https://a-gazete.github.io/quantum-turmoil/)
 - [Kurt Taktiği](https://a-gazete.github.io/kurt-taktigi/)
 - [Ala:6-8'in Bazı Yorumlanmaları Üzerine Bir Yorum](https://a-gazete.github.io/Ala6-8)
