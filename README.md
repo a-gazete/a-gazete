@@ -23,6 +23,7 @@ In order of writing within the sections.
 
 ## Dizinler 
 
+* [Öztürkçe Sözlük](https://a-gazete.github.io/ozturkce-sozluk/)
 * [Cem Karaca'nın Okuduğu Türküler](https://a-gazete.github.io/cem-karaca-turkuler/)
 * [Rüya Yorumları](https://obscure-carnival-jw4vw7776g3qqqp-8080.app.github.dev/ruyalar)  
 /*&nbsp;&nbsp;&nbsp;&nbsp; Bu bağlantı/sistem tıkladığınızda çalışmıyorsa, çalıştırmak için bana haber verin. Codespace-de çalıştırdığım için arada bir "dürtüklemem" gerekiyor.
