@@ -30,6 +30,10 @@ In order of writing within the sections.
 <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contact me to see it running, if this system isn't not on. Having it run on Codespace, I have to poke it every once in a while.
  */
 
+---
+
+All articles and pages on this site are written and maintained by a single person. To get in touch, please use the email address: [ay.gaste@gmail.com](mailto:ay.gaste@gmail.com).
+
 <!--
 **a-gazete/a-gazete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
