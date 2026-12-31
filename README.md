@@ -4,6 +4,8 @@
 
 In order of writing within the sections.
 
+Bölümler içinde yazım sırasına göre.
+
 - [Alpöge’s Proof of Reimann Conjecture – The Reactions](https://a-gazete.github.io/alpoge-reimann/)
 - [Quantum Turmoil](https://a-gazete.github.io/quantum-turmoil/)
 - [Kurt Taktiği](https://a-gazete.github.io/kurt-taktigi/)
@@ -15,13 +17,13 @@ In order of writing within the sections.
   
 <br>
 
-## Soru/Merak
+## Soru/Merak - Things to Wonder About
 
 - [Arapça "Fıtrat" ve Fransızca "Etre"](https://a-gazete.github.io/fitrat-etre/)
 
 <br>
 
-## Dizinler 
+## Dizinler - Lists
 
 * [Öztürkçe Sözlük](https://a-gazete.github.io/ozturkce-sozluk/)
 * [Cem Karaca'nın Okuduğu Türküler](https://a-gazete.github.io/cem-karaca-turkuler/)
@@ -32,7 +34,9 @@ In order of writing within the sections.
 
 ---
 
-All articles and pages on this site are written and maintained by a single person. To get in touch, please use the email address: [ay.gaste@gmail.com](mailto:ay.gaste@gmail.com).
+All articles and pages on this site are written and maintained by a single person. To get in touch, please use the email address: 
+
+Bu sitedeki tüm makaleler ve sayfalar tarafımca yazılmakta ve güncellenmektedir. İletişime geçmek için lütfen şu e-posta adresini kullanın: [ay.gaste@gmail.com](mailto:ay.gaste@gmail.com).
 
 <!--
 **a-gazete/a-gazete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
